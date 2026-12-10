@@ -82,7 +82,8 @@ entry or update instead. If the user says not to record something, don't.
 After writing, verify by reading the files back:
 
 - Every file has the content from its template, with no unfilled `<placeholder>` left except
-  intentional ones in `templates/plan.md`.
+  intentional ones in `templates/plan.md` and the file-naming pattern in the map's
+  "What lives where" tree.
 - The map lists the first area with Status, Next action (dated), and links to its
   `decisions.md`.
 - `decisions.md` has the "Currently active decisions" list at the top, and the example entry
