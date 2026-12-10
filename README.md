@@ -45,6 +45,7 @@ symlinks keep pointing at the working tree, so there's nothing to re-run unless 
 |-------|--------------|
 | `machine-health` | Report + safely clean local macOS disk / memory / caches / worktrees / Docker. |
 | `pr-review-draft` | Draft evidence-backed GitHub pull request reviews without posting them by default. |
+| `knowledge-base-starter` | Give your agent a memory across sessions: scaffold your own planning knowledge base (map, decisions log, plan template, steering block). [Guide](docs/knowledge-base-starter.md) |
 
 More skills can be added under `skills/<name>/`.
 
