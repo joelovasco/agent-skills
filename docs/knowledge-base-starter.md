@@ -150,12 +150,6 @@ flowchart TD
 The skill is one folder, `skills/knowledge-base-starter/`. Use whichever option fits your
 setup.
 
-**Claude Code (plugin marketplace):**
-```text
-/plugin marketplace add joelovasco/agent-skills
-/plugin install agent-skills@agent-skills
-```
-
 **Claude Code or Codex (clone + installer, macOS/Linux, or Windows via Git Bash/WSL):**
 ```bash
 git clone https://github.com/joelovasco/agent-skills.git
